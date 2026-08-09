@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jeyasri J | VLSI Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#07111f;
+    color:#e8eef7;
+}
+
+nav{
+    position:fixed;
+    width:100%;
+    top:0;
+    z-index:1000;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:#07111f;
+    border-bottom:1px solid #17263a;
+}
+
+.logo{
+    color:#38bdf8;
+    font-size:23px;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:28px;
+}
+
+nav a{
+    color:#dce7f5;
+    text-decoration:none;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    padding:100px 10%;
+}
+
+.hero-content{
+    max-width:800px;
+}
+
+.small-title{
+    color:#38bdf8;
+    font-size:18px;
+    margin-bottom:15px;
+}
+
+.hero h1{
+    font-size:65px;
+    margin-bottom:10px;
+}
+
+.hero h2{
+    font-size:34px;
+    color:#94a3b8;
+    margin-bottom:25px;
+}
+
+.hero p{
+    font-size:18px;
+    line-height:1.8;
+    color:#b6c3d5;
+    max-width:700px;
+}
+
+.buttons{
+    margin-top:35px;
+}
+
+.btn{
+    display:inline-block;
+    padding:13px 25px;
+    margin-right:12px;
+    border-radius:7px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.primary{
+    background:#38bdf8;
+    color:#07111f !important;
+    text-decoration:none;
+}
+
+
+.secondary{
+    border:1px solid #38bdf8;
+    color:#38bdf8;
+}
+
+section{
+    padding:90px 10%;
+}
+
+.section-title{
+    font-size:36px;
+    margin-bottom:40px;
+}
+
+.section-title span{
+    color:#38bdf8;
+}
+
+.about p{
+    max-width:900px;
+    color:#b6c3d5;
+    line-height:1.9;
+    font-size:17px;
+}
+
+.skills-container{
+    display:flex;
+    flex-wrap:wrap;
+    gap:14px;
+}
+
+.skill{
+    background:#101e31;
+    border:1px solid #20344f;
+    padding:12px 20px;
+    border-radius:7px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#101e31;
+    padding:28px;
+    border-radius:10px;
+    border:1px solid #1c304a;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-7px);
+    border-color:#38bdf8;
+}
+
+.card h3{
+    color:#38bdf8;
+    margin-bottom:15px;
+}
+
+.card p{
+    color:#b6c3d5;
+    line-height:1.7;
+}
+
+.tag{
+    display:inline-block;
+    margin-top:18px;
+    margin-right:5px;
+    padding:6px 10px;
+    background:#17283e;
+    color:#7dd3fc;
+    border-radius:5px;
+    font-size:13px;
+}
+
+.education-item,
+.internship-item{
+    margin-bottom:25px;
+    padding:25px;
+    background:#101e31;
+    border-left:4px solid #38bdf8;
+    border-radius:5px;
+}
+
+.education-item h3,
+.internship-item h3{
+    margin-bottom:8px;
+}
+
+.education-item p,
+.internship-item p{
+    color:#b6c3d5;
+    line-height:1.7;
+}
+
+.achievement{
+    padding:20px;
+    margin-bottom:15px;
+    background:#101e31;
+    border-radius:7px;
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact p{
+    color:#b6c3d5;
+    margin:15px;
+}
+
+.contact a{
+    color:#38bdf8;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    border-top:1px solid #17263a;
+    color:#718096;
+}
+
+@media(max-width:700px){
+    nav ul{
+        display:none;
+    }
+
+    .hero h1{
+        font-size:45px;
+    }
+
+    .hero h2{
+        font-size:25px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">Jeyasri.</div>
+
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#internships">Internships</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+
+<div class="hero">
+
+    <div class="hero-content">
+
+        <p class="small-title">Hello, I'm</p>
+
+        <h1>Jeyasri J</h1>
+
+        <h2>VLSI & Digital Design Enthusiast</h2>
+
+        <p>
+        Electronics and Communication Engineering student passionate about
+        VLSI, RTL Design, Digital Electronics and FPGA-based system design.
+        I enjoy transforming digital design concepts into practical hardware
+        implementations using Verilog HDL and industry-standard EDA tools.
+        </p>
+
+        <div class="buttons">
+
+            <a href="#projects" class="btn primary">
+                View My Projects
+            </a>
+
+            <a href="Jeyasri_Resume.pdf"
+               target="_blank"
+               class="btn secondary">
+                View Resume
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<section id="about" class="about">
+
+<h2 class="section-title">
+    <span>01.</span> About Me
+</h2>
+
+<p>
+I am pursuing B.E. Electronics and Communication Engineering at
+Sri Eshwar College of Engineering. My primary interests are VLSI,
+Digital Design, RTL Development and FPGA prototyping.
+
+I have hands-on exposure to Verilog HDL, SystemVerilog, digital
+verification and FPGA implementation. Through internships and
+hardware projects, I have worked with simulation, synthesis,
+FSM design and functional verification.
+
+My goal is to build a career in the VLSI industry and contribute
+to efficient and reliable digital hardware systems.
+</p>
+
+</section>
+
+
+<section id="education">
+
+<h2 class="section-title">
+    <span>02.</span> Education
+</h2>
+
+<div class="education-item">
+
+<h3>B.E. Electronics and Communication Engineering</h3>
+
+<p>
+Sri Eshwar College of Engineering<br>
+2024 – 2028<br>
+CGPA: 7.9 (up to 4th semester)
+</p>
+
+</div>
+
+<div class="education-item">
+
+<h3>Higher Secondary Education</h3>
+
+<p>
+Mary Matha Hr. Sec. School<br>
+HSC: 87%
+</p>
+
+</div>
+
+<div class="education-item">
+
+<h3>Secondary School Education</h3>
+
+<p>
+Mary Matha Hr. Sec. School<br>
+SSLC: 88.8%
+</p>
+
+</div>
+
+</section>
+
+
+<section id="skills">
+
+<h2 class="section-title">
+    <span>03.</span> Technical Skills
+</h2>
+
+<div class="skills-container">
+
+<div class="skill">Verilog HDL</div>
+<div class="skill">SystemVerilog</div>
+<div class="skill">C</div>
+<div class="skill">Digital Electronics</div>
+<div class="skill">Digital CMOS</div>
+<div class="skill">Semiconductor Devices</div>
+<div class="skill">Circuit Analysis</div>
+<div class="skill">Xilinx Vivado</div>
+<div class="skill">Cadence</div>
+<div class="skill">ModelSim</div>
+<div class="skill">MATLAB</div>
+<div class="skill">LTspice</div>
+<div class="skill">Multisim</div>
+
+</div>
+
+</section>
+
+
+<section id="internships">
+
+<h2 class="section-title">
+    <span>04.</span> Internships
+</h2>
+
+
+<div class="internship-item">
+
+<h3>NIELIT – VLSI Digital System Prototyping using FPGAs</h3>
+
+<p>
+Gained hands-on experience in HDL-based digital design,
+simulation, synthesis and FPGA implementation. Worked with
+hardware verification and real-time testing using FPGA
+development boards.
+</p>
+
+</div>
+
+
+<div class="internship-item">
+
+<h3>Univision Technologies – VLSI Design & Verification</h3>
+
+<p>
+Gained practical exposure to Verilog HDL, SystemVerilog and
+Universal Verification Methodology (UVM), including RTL
+modeling, simulation, functional verification concepts and
+UVM-based testbench architecture.
+</p>
+
+</div>
+
+</section>
+
+
+<section id="projects">
+
+<h2 class="section-title">
+    <span>05.</span> Featured Projects
+</h2>
+
+
+<div class="cards">
+
+
+<div class="card">
+
+<h3>FPGA-Based Secure ATM Controller</h3>
+
+<p>
+Designed a secure ATM controller using Verilog HDL and a
+Finite State Machine. The system supports password
+authentication, transaction processing and secure state
+transitions.
+
+The design includes button debouncing, clock division,
+timer control and seven-segment display logic and was
+simulated and verified using Xilinx Vivado.
+</p>
+
+<span class="tag">Verilog HDL</span>
+<span class="tag">FSM</span>
+<span class="tag">Xilinx Vivado</span>
+<span class="tag">FPGA</span>
+
+</div>
+
+
+<div class="card">
+
+<h3>Smart Elevator Controller</h3>
+
+<p>
+Designed and implemented an FPGA-based smart elevator
+controller capable of processing floor requests, controlling
+safe door operations and providing step-by-step floor
+movement.
+
+The RTL functionality was verified using testbench
+waveforms.
+</p>
+
+<span class="tag">Verilog</span>
+<span class="tag">FPGA</span>
+<span class="tag">RTL Design</span>
+
+</div>
+
+
+<div class="card">
+
+<h3>Smart Parking Slot Management System</h3>
+
+<p>
+Developed an FSM-based smart parking system with
+password-protected parking slots, VIP handling, dynamic
+slot prioritization and automatic slot release.
+
+The system demonstrates practical application of FSM
+modeling and digital design concepts.
+</p>
+
+<span class="tag">Verilog</span>
+<span class="tag">FSM</span>
+<span class="tag">Logisim Evolution</span>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+<section id="achievements">
+
+<h2 class="section-title">
+    <span>06.</span> Achievements
+</h2>
+
+<div class="achievement">
+🏆 Best Project Award – VLSI Hackathon, SECE (2025)
+</div>
+
+<div class="achievement">
+🥇 First Place – Paper Presentation, KGISL (2024)
+</div>
+
+<div class="achievement">
+💻 Solved 800+ programming problems on SkillRack
+</div>
+
+<div class="achievement">
+⚡ Solved 25+ HDL problems on HDLBits
+</div>
+
+</section>
+
+
+<section id="contact" class="contact">
+
+<h2 class="section-title">
+    <span>07.</span> Get In Touch
+</h2>
+
+<p>
+I'm interested in opportunities related to
+VLSI, RTL Design, Digital Design and FPGA Development.
+</p>
+
+<p>
+📧
+<a href="mailto:jeyasri.j2024ece@sece.ac.in">
+jeyasri.j2024ece@sece.ac.in
+</a>
+</p>
+
+<div class="buttons">
+
+<a href="mailto:jeyasri.j2024ece@sece.ac.in"
+   class="btn primary">
+   Contact Me
+</a>
+
+</div>
+
+</section>
+
+
+<footer>
+
+<p>
+Designed & Built by Jeyasri J | 2026
+</p>
+
+</footer>
+
+</body>
+</html>
