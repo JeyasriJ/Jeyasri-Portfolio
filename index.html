@@ -1,249 +1,348 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Jeyasri J - Electronics and Communication Engineering student passionate about VLSI, RTL Design, Digital Electronics and FPGA-based system design.">
 <title>Jeyasri J | VLSI Portfolio</title>
 
 <style>
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    scroll-behavior:smooth;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
 }
 
-body{
-    font-family:Arial, sans-serif;
-    background:#07111f;
-    color:#e8eef7;
+body {
+    font-family: Arial, sans-serif;
+    background: #07111f;
+    color: #e8eef7;
+    line-height: 1.6;
 }
 
-nav{
-    position:fixed;
-    width:100%;
-    top:0;
-    z-index:1000;
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    padding:20px 8%;
-    background:#07111f;
-    border-bottom:1px solid #17263a;
+nav {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 8%;
+    background: #07111f;
+    border-bottom: 1px solid #17263a;
 }
 
-.logo{
-    color:#38bdf8;
-    font-size:23px;
-    font-weight:bold;
+.logo {
+    color: #38bdf8;
+    font-size: 23px;
+    font-weight: bold;
 }
 
-nav ul{
-    display:flex;
-    list-style:none;
-    gap:28px;
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
 }
 
-nav a{
-    color:#dce7f5;
-    text-decoration:none;
+nav a {
+    color: #dce7f5;
+    text-decoration: none;
+    font-size: 15px;
 }
 
-nav a:hover{
-    color:#38bdf8;
+nav a:hover {
+    color: #38bdf8;
 }
 
-.hero{
-    min-height:100vh;
-    display:flex;
-    align-items:center;
-    padding:100px 10%;
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 120px 10% 80px;
 }
 
-.hero-content{
-    max-width:800px;
+.hero-content {
+    max-width: 800px;
 }
 
-.small-title{
-    color:#38bdf8;
-    font-size:18px;
-    margin-bottom:15px;
+.small-title {
+    color: #38bdf8;
+    font-size: 18px;
+    margin-bottom: 15px;
 }
 
-.hero h1{
-    font-size:65px;
-    margin-bottom:10px;
+.hero h1 {
+    font-size: 65px;
+    line-height: 1.2;
+    margin-bottom: 10px;
 }
 
-.hero h2{
-    font-size:34px;
-    color:#94a3b8;
-    margin-bottom:25px;
+.hero h2 {
+    font-size: 34px;
+    color: #94a3b8;
+    margin-bottom: 25px;
 }
 
-.hero p{
-    font-size:18px;
-    line-height:1.8;
-    color:#b6c3d5;
-    max-width:700px;
+.hero p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #b6c3d5;
+    max-width: 750px;
 }
 
-.buttons{
-    margin-top:35px;
+.buttons {
+    margin-top: 35px;
 }
 
-.btn{
-    display:inline-block;
-    padding:13px 25px;
-    margin-right:12px;
-    border-radius:7px;
-    text-decoration:none;
-    font-weight:bold;
+.btn {
+    display: inline-block;
+    padding: 13px 25px;
+    margin-right: 12px;
+    margin-bottom: 10px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
 }
 
-.primary{
-    background:#38bdf8;
-    color:#07111f !important;
-    text-decoration:none;
+.primary {
+    background: #38bdf8;
+    color: #07111f;
 }
 
-
-.secondary{
-    border:1px solid #38bdf8;
-    color:#38bdf8;
+.primary:hover {
+    background: #0ea5e9;
 }
 
-section{
-    padding:90px 10%;
+.secondary {
+    border: 1px solid #38bdf8;
+    color: #38bdf8;
 }
 
-.section-title{
-    font-size:36px;
-    margin-bottom:40px;
+.secondary:hover {
+    background: #38bdf8;
+    color: #07111f;
 }
 
-.section-title span{
-    color:#38bdf8;
+section {
+    padding: 90px 10%;
+    scroll-margin-top: 65px;
 }
 
-.about p{
-    max-width:900px;
-    color:#b6c3d5;
-    line-height:1.9;
-    font-size:17px;
+.section-title {
+    font-size: 36px;
+    margin-bottom: 40px;
 }
 
-.skills-container{
-    display:flex;
-    flex-wrap:wrap;
-    gap:14px;
+.section-title span {
+    color: #38bdf8;
 }
 
-.skill{
-    background:#101e31;
-    border:1px solid #20344f;
-    padding:12px 20px;
-    border-radius:7px;
+.about p {
+    max-width: 900px;
+    color: #b6c3d5;
+    line-height: 1.9;
+    font-size: 17px;
 }
 
-.cards{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
-    gap:25px;
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
 }
 
-.card{
-    background:#101e31;
-    padding:28px;
-    border-radius:10px;
-    border:1px solid #1c304a;
-    transition:.3s;
+.skill {
+    background: #101e31;
+    border: 1px solid #20344f;
+    padding: 12px 20px;
+    border-radius: 7px;
+    color: #dce7f5;
 }
 
-.card:hover{
-    transform:translateY(-7px);
-    border-color:#38bdf8;
+.skill-category {
+    margin-bottom: 30px;
 }
 
-.card h3{
-    color:#38bdf8;
-    margin-bottom:15px;
+.skill-category h3 {
+    color: #38bdf8;
+    margin-bottom: 15px;
 }
 
-.card p{
-    color:#b6c3d5;
-    line-height:1.7;
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
 }
 
-.tag{
-    display:inline-block;
-    margin-top:18px;
-    margin-right:5px;
-    padding:6px 10px;
-    background:#17283e;
-    color:#7dd3fc;
-    border-radius:5px;
-    font-size:13px;
+.card {
+    background: #101e31;
+    padding: 28px;
+    border-radius: 10px;
+    border: 1px solid #1c304a;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    border-color: #38bdf8;
+}
+
+.card h3 {
+    color: #38bdf8;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #b6c3d5;
+    line-height: 1.8;
+}
+
+.tag {
+    display: inline-block;
+    margin-top: 18px;
+    margin-right: 5px;
+    margin-bottom: 5px;
+    padding: 6px 10px;
+    background: #17283e;
+    color: #7dd3fc;
+    border-radius: 5px;
+    font-size: 13px;
 }
 
 .education-item,
-.internship-item{
-    margin-bottom:25px;
-    padding:25px;
-    background:#101e31;
-    border-left:4px solid #38bdf8;
-    border-radius:5px;
+.internship-item,
+.certificate-item {
+    margin-bottom: 25px;
+    padding: 25px;
+    background: #101e31;
+    border-left: 4px solid #38bdf8;
+    border-radius: 5px;
 }
 
 .education-item h3,
-.internship-item h3{
-    margin-bottom:8px;
+.internship-item h3,
+.certificate-item h3 {
+    color: #e8eef7;
+    margin-bottom: 8px;
 }
 
 .education-item p,
-.internship-item p{
-    color:#b6c3d5;
-    line-height:1.7;
+.internship-item p,
+.certificate-item p {
+    color: #b6c3d5;
+    line-height: 1.8;
 }
 
-.achievement{
-    padding:20px;
-    margin-bottom:15px;
-    background:#101e31;
-    border-radius:7px;
+.year {
+    color: #38bdf8;
+    font-size: 14px;
+    font-weight: bold;
 }
 
-.contact{
-    text-align:center;
+.achievement {
+    padding: 20px;
+    margin-bottom: 15px;
+    background: #101e31;
+    border-radius: 7px;
+    border-left: 3px solid #38bdf8;
 }
 
-.contact p{
-    color:#b6c3d5;
-    margin:15px;
+.profile-card {
+    background: #101e31;
+    border: 1px solid #20344f;
+    padding: 22px;
+    border-radius: 8px;
+    margin-bottom: 15px;
 }
 
-.contact a{
-    color:#38bdf8;
+.profile-card h3 {
+    color: #38bdf8;
+    margin-bottom: 5px;
 }
 
-footer{
-    text-align:center;
-    padding:30px;
-    border-top:1px solid #17263a;
-    color:#718096;
+.profile-card p {
+    color: #b6c3d5;
 }
 
-@media(max-width:700px){
-    nav ul{
-        display:none;
+.contact {
+    text-align: center;
+}
+
+.contact p {
+    color: #b6c3d5;
+    margin: 15px;
+}
+
+.contact a {
+    color: #38bdf8;
+    text-decoration: none;
+}
+
+.contact a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    border-top: 1px solid #17263a;
+    color: #718096;
+}
+
+@media(max-width: 900px) {
+    nav {
+        padding: 15px 5%;
     }
 
-    .hero h1{
-        font-size:45px;
+    nav ul {
+        gap: 13px;
     }
 
-    .hero h2{
-        font-size:25px;
+    nav a {
+        font-size: 13px;
+    }
+}
+
+@media(max-width: 700px) {
+    nav {
+        position: relative;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero {
+        min-height: auto;
+        padding: 100px 7%;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .hero h2 {
+        font-size: 25px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    section {
+        padding: 65px 7%;
+    }
+
+    .section-title {
+        font-size: 29px;
     }
 }
 </style>
@@ -251,22 +350,27 @@ footer{
 
 <body>
 
+<!-- NAVIGATION -->
+
 <nav>
     <div class="logo">Jeyasri.</div>
 
     <ul>
         <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#internships">Internships</a></li>
         <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certificates</a></li>
         <li><a href="#achievements">Achievements</a></li>
         <li><a href="#contact">Contact</a></li>
     </ul>
 </nav>
 
 
-<div class="hero">
+<!-- HOME -->
 
+<div class="hero">
     <div class="hero-content">
 
         <p class="small-title">Hello, I'm</p>
@@ -276,10 +380,11 @@ footer{
         <h2>VLSI & Digital Design Enthusiast</h2>
 
         <p>
-        Electronics and Communication Engineering student passionate about
-        VLSI, RTL Design, Digital Electronics and FPGA-based system design.
-        I enjoy transforming digital design concepts into practical hardware
-        implementations using Verilog HDL and industry-standard EDA tools.
+            Electronics and Communication Engineering student passionate
+            about VLSI, RTL Design, Digital Electronics and FPGA-based
+            system design. I enjoy transforming digital design concepts
+            into practical hardware implementations using Verilog HDL
+            and industry-standard EDA tools.
         </p>
 
         <div class="buttons">
@@ -288,288 +393,479 @@ footer{
                 View My Projects
             </a>
 
-            <a href="Jeyasri_Resume.pdf"
+            <a href="Jeyasri_J_Resume.pdf"
                target="_blank"
+               rel="noopener noreferrer"
                class="btn secondary">
                 View Resume
             </a>
 
         </div>
-
     </div>
-
 </div>
 
+
+<!-- ABOUT -->
 
 <section id="about" class="about">
 
-<h2 class="section-title">
-    <span>01.</span> About Me
-</h2>
+    <h2 class="section-title">
+        <span>01.</span> About Me
+    </h2>
 
-<p>
-I am pursuing B.E. Electronics and Communication Engineering at
-Sri Eshwar College of Engineering. My primary interests are VLSI,
-Digital Design, RTL Development and FPGA prototyping.
+    <p>
+        I am pursuing B.E. Electronics and Communication Engineering
+        at Sri Eshwar College of Engineering, Coimbatore.
 
-I have hands-on exposure to Verilog HDL, SystemVerilog, digital
-verification and FPGA implementation. Through internships and
-hardware projects, I have worked with simulation, synthesis,
-FSM design and functional verification.
+        My primary interests are VLSI, Digital Design, RTL Development
+        and FPGA prototyping.
 
-My goal is to build a career in the VLSI industry and contribute
-to efficient and reliable digital hardware systems.
-</p>
+        I have practical exposure to Verilog HDL, SystemVerilog,
+        digital verification and FPGA implementation through
+        internships and hardware projects.
+
+        I am interested in developing my technical knowledge in
+        semiconductor technology, digital system design and
+        functional verification, with the goal of building a
+        career in the VLSI industry.
+    </p>
 
 </section>
 
+
+<!-- EDUCATION -->
 
 <section id="education">
 
-<h2 class="section-title">
-    <span>02.</span> Education
-</h2>
+    <h2 class="section-title">
+        <span>02.</span> Education
+    </h2>
 
-<div class="education-item">
+    <div class="education-item">
 
-<h3>B.E. Electronics and Communication Engineering</h3>
+        <h3>B.E. Electronics and Communication Engineering</h3>
 
-<p>
-Sri Eshwar College of Engineering<br>
-2024 – 2028<br>
-CGPA: 7.9 (up to 4th semester)
-</p>
+        <p>
+            Sri Eshwar College of Engineering, Coimbatore<br>
+            CGPA: 7.9 (up to 4th semester)
+        </p>
 
-</div>
+        <span class="year">2024 – 2028</span>
 
-<div class="education-item">
+    </div>
 
-<h3>Higher Secondary Education</h3>
+    <div class="education-item">
 
-<p>
-Mary Matha Hr. Sec. School<br>
-HSC: 87%
-</p>
+        <h3>Higher Secondary Certificate (HSC)</h3>
 
-</div>
+        <p>
+            Mary Matha Hr. Sec. School<br>
+            Percentage: 87%
+        </p>
 
-<div class="education-item">
+        <span class="year">2023 – 2024</span>
 
-<h3>Secondary School Education</h3>
+    </div>
 
-<p>
-Mary Matha Hr. Sec. School<br>
-SSLC: 88.8%
-</p>
+    <div class="education-item">
 
-</div>
+        <h3>Secondary School Leaving Certificate (SSLC)</h3>
+
+        <p>
+            Mary Matha Hr. Sec. School<br>
+            Percentage: 88.8%
+        </p>
+
+        <span class="year">2021 – 2022</span>
+
+    </div>
 
 </section>
 
+
+<!-- TECHNICAL SKILLS -->
 
 <section id="skills">
 
-<h2 class="section-title">
-    <span>03.</span> Technical Skills
-</h2>
+    <h2 class="section-title">
+        <span>03.</span> Technical Skills
+    </h2>
 
-<div class="skills-container">
+    <div class="skill-category">
 
-<div class="skill">Verilog HDL</div>
-<div class="skill">SystemVerilog</div>
-<div class="skill">C</div>
-<div class="skill">Digital Electronics</div>
-<div class="skill">Digital CMOS</div>
-<div class="skill">Semiconductor Devices</div>
-<div class="skill">Circuit Analysis</div>
-<div class="skill">Xilinx Vivado</div>
-<div class="skill">Cadence</div>
-<div class="skill">ModelSim</div>
-<div class="skill">MATLAB</div>
-<div class="skill">LTspice</div>
-<div class="skill">Multisim</div>
+        <h3>Programming Languages</h3>
 
-</div>
+        <div class="skills-container">
+            <div class="skill">Verilog HDL</div>
+            <div class="skill">SystemVerilog</div>
+            <div class="skill">C (Basics)</div>
+            <div class="skill">Python (Basics)</div>
+        </div>
+
+    </div>
+
+    <div class="skill-category">
+
+        <h3>Core Concepts</h3>
+
+        <div class="skills-container">
+            <div class="skill">Digital Electronics</div>
+            <div class="skill">Circuit Analysis</div>
+            <div class="skill">Analog Electronics</div>
+            <div class="skill">Semiconductor Devices</div>
+            <div class="skill">Digital CMOS</div>
+        </div>
+
+    </div>
+
+    <div class="skill-category">
+
+        <h3>EDA Tools & Software</h3>
+
+        <div class="skills-container">
+            <div class="skill">Cadence Virtuoso</div>
+            <div class="skill">Synopsys</div>
+            <div class="skill">Intel Quartus</div>
+            <div class="skill">Xilinx Vivado</div>
+            <div class="skill">MATLAB</div>
+            <div class="skill">LTspice</div>
+            <div class="skill">ModelSim</div>
+            <div class="skill">Multisim</div>
+            <div class="skill">Canva</div>
+            <div class="skill">Microsoft Excel</div>
+        </div>
+
+    </div>
 
 </section>
 
+
+<!-- INTERNSHIPS -->
 
 <section id="internships">
 
-<h2 class="section-title">
-    <span>04.</span> Internships
-</h2>
+    <h2 class="section-title">
+        <span>04.</span> Internships
+    </h2>
 
+    <div class="internship-item">
 
-<div class="internship-item">
+        <h3>VLSI Design and Verification – Univision Technologies</h3>
 
-<h3>NIELIT – VLSI Digital System Prototyping using FPGAs</h3>
+        <p>
+            Completed an internship in VLSI Design and Verification
+            at Univision Technologies. Acquired practical knowledge
+            of Verilog HDL, SystemVerilog and Universal Verification
+            Methodology (UVM) through structured training and
+            hands-on exercises.
 
-<p>
-Gained hands-on experience in HDL-based digital design,
-simulation, synthesis and FPGA implementation. Worked with
-hardware verification and real-time testing using FPGA
-development boards.
-</p>
+            Learned RTL modeling, simulation, digital verification
+            concepts and the fundamentals of UVM-based testbench
+            architecture. Strengthened understanding of
+            industry-standard VLSI design and functional
+            verification methodologies.
+        </p>
 
-</div>
+        <span class="year">2026</span>
 
+    </div>
 
-<div class="internship-item">
+    <div class="internship-item">
 
-<h3>Univision Technologies – VLSI Design & Verification</h3>
+        <h3>VLSI – Digital System Prototyping Using FPGAs – NIELIT</h3>
 
-<p>
-Gained practical exposure to Verilog HDL, SystemVerilog and
-Universal Verification Methodology (UVM), including RTL
-modeling, simulation, functional verification concepts and
-UVM-based testbench architecture.
-</p>
+        <p>
+            Completed an internship in VLSI – Digital System
+            Prototyping using FPGAs at the National Institute
+            of Electronics and Information Technology (NIELIT).
 
-</div>
+            Gained hands-on experience in HDL-based digital
+            design, simulation, synthesis and FPGA implementation.
+            Worked on hardware verification and real-time testing
+            using FPGA development boards.
+
+            Strengthened practical understanding of digital logic
+            and VLSI design flow.
+        </p>
+
+        <span class="year">2025</span>
+
+    </div>
 
 </section>
 
+
+<!-- PROJECTS -->
 
 <section id="projects">
 
-<h2 class="section-title">
-    <span>05.</span> Featured Projects
-</h2>
+    <h2 class="section-title">
+        <span>05.</span> Featured Projects
+    </h2>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <h3>AI-Driven Multi-Sensor IoT System for Predictive Wandering Detection in Dementia Patients</h3>
+
+            <p>
+                Developed an AI-driven IoT-based dementia patient
+                monitoring system with registered-patient identification,
+                movement tracking and wandering-risk prediction.
+
+                Integrated YOLOv8, ByteTrack, YuNet, SFace and
+                Random Forest for computer vision and behaviour
+                analysis.
+
+                Integrated ESP32 with magnetic door and vibration
+                sensors, a servo-motor-based automatic door-lock
+                mechanism for high-risk alerts and a Flask dashboard.
+
+                The project demonstrates practical applications
+                of AI, IoT, computer vision and embedded systems.
+            </p>
+
+            <span class="tag">Python</span>
+            <span class="tag">YOLOv8</span>
+            <span class="tag">ByteTrack</span>
+            <span class="tag">SFace</span>
+            <span class="tag">Random Forest</span>
+            <span class="tag">ESP32</span>
+            <span class="tag">IoT</span>
+
+            <span class="year">2026</span>
+
+        </div>
 
 
-<div class="cards">
+        <div class="card">
+
+            <h3>Smart Parking Slot Management System (FSM Simulation)</h3>
+
+            <p>
+                Designed and simulated an FSM-based parking
+                management system with password-protected slots,
+                VIP handling, dynamic slot prioritization and
+                automatic slot release.
+
+                Implemented using Verilog HDL and Logisim Evolution,
+                demonstrating practical applications of digital
+                design, FSM modeling and VLSI concepts.
+            </p>
+
+            <span class="tag">Verilog HDL</span>
+            <span class="tag">FSM</span>
+            <span class="tag">Logisim Evolution</span>
+            <span class="tag">Digital Design</span>
+
+            <span class="year">2025</span>
+
+        </div>
 
 
-<div class="card">
+        <div class="card">
 
-<h3>FPGA-Based Secure ATM Controller</h3>
+            <h3>Smart Elevator Controller (Verilog HDL, FPGA Simulation)</h3>
 
-<p>
-Designed a secure ATM controller using Verilog HDL and a
-Finite State Machine. The system supports password
-authentication, transaction processing and secure state
-transitions.
+            <p>
+                Designed and implemented a Smart Elevator Controller
+                using Verilog HDL, capable of handling floor requests,
+                safe door operations and step-by-step movement.
 
-The design includes button debouncing, clock division,
-timer control and seven-segment display logic and was
-simulated and verified using Xilinx Vivado.
-</p>
+                The design was simulated and verified on FPGA using
+                testbench waveforms to ensure correct functionality.
 
-<span class="tag">Verilog HDL</span>
-<span class="tag">FSM</span>
-<span class="tag">Xilinx Vivado</span>
-<span class="tag">FPGA</span>
+                Demonstrates a low-cost, modular and scalable
+                approach to elevator controller design.
+            </p>
 
-</div>
+            <span class="tag">Verilog HDL</span>
+            <span class="tag">FPGA</span>
+            <span class="tag">RTL Design</span>
+            <span class="tag">Testbench</span>
 
+            <span class="year">2025</span>
 
-<div class="card">
+        </div>
 
-<h3>Smart Elevator Controller</h3>
-
-<p>
-Designed and implemented an FPGA-based smart elevator
-controller capable of processing floor requests, controlling
-safe door operations and providing step-by-step floor
-movement.
-
-The RTL functionality was verified using testbench
-waveforms.
-</p>
-
-<span class="tag">Verilog</span>
-<span class="tag">FPGA</span>
-<span class="tag">RTL Design</span>
-
-</div>
-
-
-<div class="card">
-
-<h3>Smart Parking Slot Management System</h3>
-
-<p>
-Developed an FSM-based smart parking system with
-password-protected parking slots, VIP handling, dynamic
-slot prioritization and automatic slot release.
-
-The system demonstrates practical application of FSM
-modeling and digital design concepts.
-</p>
-
-<span class="tag">Verilog</span>
-<span class="tag">FSM</span>
-<span class="tag">Logisim Evolution</span>
-
-</div>
-
-
-</div>
+    </div>
 
 </section>
 
+
+<!-- CERTIFICATIONS -->
+
+<section id="certifications">
+
+    <h2 class="section-title">
+        <span>06.</span> Certifications
+    </h2>
+
+    <div class="certificate-item">
+
+        <h3>VLSI Design Flow: RTL to GDS</h3>
+
+        <p>
+            NPTEL
+        </p>
+
+        <span class="year">2026</span>
+
+    </div>
+
+    <div class="certificate-item">
+
+        <h3>C-Based VLSI Design</h3>
+
+        <p>
+            NPTEL
+        </p>
+
+        <span class="year">2026</span>
+
+    </div>
+
+    <div class="certificate-item">
+
+        <h3>Design Thinking – A Primer</h3>
+
+        <p>
+            NPTEL
+        </p>
+
+        <span class="year">2026</span>
+
+    </div>
+
+</section>
+
+
+<!-- ACHIEVEMENTS -->
 
 <section id="achievements">
 
-<h2 class="section-title">
-    <span>06.</span> Achievements
-</h2>
+    <h2 class="section-title">
+        <span>07.</span> Achievements
+    </h2>
 
-<div class="achievement">
-🏆 Best Project Award – VLSI Hackathon, SECE (2025)
-</div>
+    <div class="achievement">
+        🏆 Secured Best Project Award in VLSI Hackathon
+        conducted by Sri Eshwar College of Engineering (2025).
+    </div>
 
-<div class="achievement">
-🥇 First Place – Paper Presentation, KGISL (2024)
-</div>
-
-<div class="achievement">
-💻 Solved 800+ programming problems on SkillRack
-</div>
-
-<div class="achievement">
-⚡ Solved 25+ HDL problems on HDLBits
-</div>
+    <div class="achievement">
+        🥇 Secured First Place in Paper Presentation
+        at KGISL (2024).
+    </div>
 
 </section>
 
+
+<!-- CODING PROFILES -->
+
+<section id="coding">
+
+    <h2 class="section-title">
+        <span>08.</span> Coding Profiles
+    </h2>
+
+    <div class="cards">
+
+        <div class="profile-card">
+
+            <h3>HDLBits</h3>
+
+            <p>
+                Profile: Jeyasri.J<br>
+                Solved 25+ HDL problems.
+            </p>
+
+        </div>
+
+        <div class="profile-card">
+
+            <h3>SkillRack</h3>
+
+            <p>
+                Profile: JEYASRI J<br>
+                Solved 800+ problems<br>
+                Bronze: 160+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
 
 <section id="contact" class="contact">
 
-<h2 class="section-title">
-    <span>07.</span> Get In Touch
-</h2>
+    <h2 class="section-title">
+        <span>09.</span> Get In Touch
+    </h2>
 
-<p>
-I'm interested in opportunities related to
-VLSI, RTL Design, Digital Design and FPGA Development.
-</p>
+    <p>
+        I'm interested in opportunities related to VLSI,
+        RTL Design, Digital Design and FPGA Development.
+    </p>
 
-<p>
-📧
-<a href="mailto:jeyasri.j2024ece@sece.ac.in">
-jeyasri.j2024ece@sece.ac.in
-</a>
-</p>
+    <p>
+        📧 Email:
+        <a href="mailto:jeyasri.j2024ece@sece.ac.in">
+            jeyasri.j2024ece@sece.ac.in
+        </a>
+    </p>
 
-<div class="buttons">
+    <p>
+        📱 Phone:
+        <a href="tel:9080113362">
+            9080113362
+        </a>
+    </p>
 
-<a href="mailto:jeyasri.j2024ece@sece.ac.in"
-   class="btn primary">
-   Contact Me
-</a>
+    <p>
+        💻 GitHub:
+        <a href="https://github.com/JeyasriJ"
+           target="_blank"
+           rel="noopener noreferrer">
+            GitHub Profile
+        </a>
+    </p>
 
-</div>
+    <div class="buttons">
+
+        <a href="mailto:jeyasri.j2024ece@sece.ac.in"
+           class="btn primary">
+            Contact Me
+        </a>
+
+        <a href="Jeyasri_J_Resume.pdf"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="btn secondary">
+            Download / View Resume
+        </a>
+
+    </div>
 
 </section>
 
 
+<!-- FOOTER -->
+
 <footer>
 
-<p>
-Designed & Built by Jeyasri J | 2026
-</p>
+    <p>
+        Designed & Built by Jeyasri J | 2026
+    </p>
+
+    <p>
+        VLSI | RTL Design | Digital Electronics | FPGA
+    </p>
 
 </footer>
 
